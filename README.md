@@ -10,6 +10,9 @@
 
 ---
 
+<details>
+<summary>Overview</summary>
+
 ## 0. Background / Preliminary Part: ASIC Reverse-Engineering Puzzle
 
 Prior to the main design challenge, Jane Street released a standalone **ASIC Reverse-Engineering Puzzle** ([blog post](https://blog.janestreet.com/can-you-reverse-engineer-an-asic/)). It is included here as context/Part 0 for completeness, though the **main focus of this repository is the Protocol Emulator ASIC design** (Sections 1–6).
@@ -96,6 +99,8 @@ All designs must be implemented using the **Tiny Tapeout IHP Verilog Template** 
 2. **Protocol Coverage & Uniqueness:** Demonstrated protocols and novel architectural capabilities
 3. **Verification & Methodology:** Rigor of design and verification approach (including novel EDA/verification workflows)
 4. **Documentation Clarity:** Readability of the write-up and clarity of any new techniques introduced
+
+</details>
 
 ---
 
